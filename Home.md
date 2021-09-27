@@ -9,7 +9,7 @@ The apple-system-logger (asl) library is a Ruby interface for the Mac equivalent
 * rake (development only)
 
 # Synopsis
-```
+```ruby
 require 'apple-system-logger'
 
 # With defaults
